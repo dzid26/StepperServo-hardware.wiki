@@ -20,4 +20,4 @@ The situation is even better. Having single phases energized continuously is rar
 
 To summarize, the biggest hit the driver takes if the single phase is energized and the motor is stationary. Then If both phases are energized (45deg electrical angle), or if the motor is rotating, half of the power is generated in each chip.
 
-Btw, the total RMS current consumption for both phases phase shifted by 90deg is (sqrt(2)/2*target_mA) / sqrt(2)*2 = target_mA. This is nice because I can say the board is rated 3.3A combined RMS, which is the same value as an individual phase driver max current. 
+Btw, the total RMS current consumption for both phases phase shifted by 90deg is (sqrt(2)/2*target_mA) / sqrt(2)*2 = target_mA. This is nice because I can say the board is rated 3.3A combined RMS or simply 3.3A - the same value as an individual phase driver max current. 
