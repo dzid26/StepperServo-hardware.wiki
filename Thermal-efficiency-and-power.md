@@ -36,13 +36,13 @@ _Note, at higher speeds, the actual current will be even lower than the target d
 
 ### Overtemperature protection
 A4950 Hardware overtemperature protection kicks in at 150°C after:
-| Rev      | 1 phase @ 3.3A | 2 phases combined @ 4.65Amp |
+| Rev      | 1 phase @ 3.3A@12V@3ohm@30C | 2 phases combined @ 4.65Amp |
 |----------|----------|----------|
-| v0.1  no thermal paste |  3-5s | 30s |
-| v0.2 not screwed to motor    | 7 (@36°C) -13s(@25°C) | 24 |
-| v0.2 screwed to motor (case on) no thermal paste   |>3min - Test stopped at 50°C ChipTemp|>3min - Test stopped at 55°C ChipTemp|
+| v0.1  no thermal paste unscrewed |  1.4-2.8s | 35s |
+| v0.1  no thermal paste |  3-5s | 35s |
+| v0.2  no thermal paste unscrewed| 1.4-2s | 37s|
+| v0.2  no thermal paste unscrewed| 1.4-2s | 37s|
 
-Thus V0.2 doesn't necessarily need thermal paste. Peak current is not limited by the chip dissipation but by PCB -> motor -> ambient dissipation. That means that peak current doesn't have to be limited as long as the PCB temperature is below 55°C ChipTemp. These are conservative and probably higher temperatures can be reached, TBD. 
 
 Thermal photo of PCB v0.1
 
