@@ -32,9 +32,9 @@ Replace R with Rmotor (about 3ohm) or Rdson (up to 1ohm) to estimate motor or ch
 
 _Note, at higher speeds, the actual current will be even lower than the target due to [BEMF](https://en.wikipedia.org/wiki/Counter-electromotive_force)._
 
-## Overtemperature protection
+### Overtemperature protection
 A4950 Hardware overtemperature protection kicks in at 150°C after:
-| Rev      | 1 phase 3.3A | 2 phases 3.3Amp combined |
+| Rev      | 1 phase 3.3A | 2 phases 4.65Amp combined |
 |----------|----------|----------|
 | v0.1  no thermal paste |  3-5s | 30s |
 | v0.2 not screwed to motor    | 7 (@36°C) -13s(@25°C) | 24 |
