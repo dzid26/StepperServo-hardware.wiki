@@ -36,12 +36,9 @@ _Note, at higher speeds, the actual current will be even lower than the target d
 
 ### Overtemperature protection
 A4950 Hardware overtemperature protection kicks in at 150°C after:
-| Rev      | 1 phase @ 3.3A@12V@3ohm@30C | 2 phases combined @ 4.65Amp |
-|----------|----------|----------|
-| v0.1  no thermal paste unscrewed |  1.4-2.8s | 35s |
-| v0.1  no thermal paste |  3-5s | 35s |
-| v0.2  no thermal paste unscrewed| 1.4-2s | 37s|
-| v0.2  no thermal paste unscrewed| 1.4-2s | 37s|
+| Rev      | 1 phase @ 3.3A@25-30C | 1 phase @ 3.3A@3ohm@45-50C | 2 phases combined @ 4.65Amp 30-50C |
+|----------|----------|----------|----------|
+| no thermal paste | 3s |  1.5s | 30s|
 
 
 Thermal photo of PCB v0.1
