@@ -42,8 +42,7 @@ Times until hardware protection limits current:
 |time, PCB temp| 3s, 30C|  1.5s & 50C | 30s 50C|
 
 
-Thermal photo of PCB v0.1
-
+Example thermal photo: 
 <img src="https://github.com/dzid26/StepperServoCAN/assets/841061/44532af2-7abd-4e6a-b07f-a00ff30f0a81" alt="thermal image" width="300" />
 
 
