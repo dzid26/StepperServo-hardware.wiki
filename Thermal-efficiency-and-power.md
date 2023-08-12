@@ -35,10 +35,10 @@ Replace R with Rmotor (about 3ohm) or Rdson (up to 1ohm) to only estimate motor 
 _Note, at higher speeds, the actual current will be even lower than the target due to [BEMF](https://en.wikipedia.org/wiki/Counter-electromotive_force)._
 
 ### Overtemperature protection
-A4950 Hardware overtemperature protection kicks in at 150°C after:
-| Rev      | 1 phase @ 3.3A@25-30C | 1 phase @ 3.3A@3ohm@45-50C | 2 phases combined @ 4.65Amp 30-50C |
-|----------|----------|----------|----------|
-| no thermal paste | 3s |  1.5s | 30s|
+A4950 Hardware overtemperature protection kicks in at 150°C after. Condition - no thermal paste, 12V supply, 3ohm motor.
+| 1 phase @ 3.3A@25-30C | 1 phase @ 3.3A@3ohm@45-50C | 2 phases combined @ 4.65Amp 30-50C |
+|----------|----------|----------|
+| 3s |  1.5s | 30s|
 
 
 Thermal photo of PCB v0.1
