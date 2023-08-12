@@ -36,9 +36,10 @@ _Note, at higher speeds, the actual current will be even lower than the target d
 
 ### Overtemperature protection
 A4950 Hardware overtemperature protection kicks in at 150°C after. Condition - no thermal paste, 12V supply, 3ohm motor.
-| 1 phase @ 3.3A@25-30C | 1 phase @ 3.3A@3ohm@45-50C | 2 phases combined @ 4.65Amp 30-50C |
-|----------|----------|----------|
-| 3s |  1.5s | 30s|
+Times until hardware protection limits current:
+|intial conditions| 1 phase @ 3.3A, 25C | 1 phase @ 3.3A@3ohm, 45C | 2 phases combined @ 4.65Amp, 30C |
+|--------|----------|----------|----------|
+|time, PCB temp| 3s, 30C|  1.5s & 50C | 30s 50C|
 
 
 Thermal photo of PCB v0.1
