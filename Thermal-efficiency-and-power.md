@@ -39,9 +39,10 @@ To summarize, the A4950 driver will reach the highest temperature if the single 
 ### Overtemperature protection
 A4950 Hardware overtemperature protection kicks in at 150°C after. Condition - no thermal paste, 12V supply, 3ohm motor - worst case scenario, i.e. in a standstill.
 Times until hardware protection limits current:
-|intial conditions| 1 phase @ 3.3A, 25C | 1 phase @ 3.3A@3ohm, 45C | 2 phases combined @ 4.65Amp, 30C |
-|--------|----------|----------|----------|
-|time, PCB temp| 3s, 30C|  1.5s & 50C | 30s 50C|
+Different board version / driver model. 
+<img width="304" alt="image" src="https://github.com/dzid26/StepperServo-hardware/assets/841061/45d7093b-75e3-4a69-b63c-f78cfcebd3f1">
+
+
 
 
 Example thermal snapshot: 
