@@ -4,5 +4,6 @@ Schematics
 
 
 Board:
-![JLCPCB top](https://github.com/dzid26/StepperServo-hardware/assets/841061/b263339a-5e2c-4324-aedf-6a2855ebaf80)
+![top](https://github.com/user-attachments/assets/54155ab1-3967-41ee-bfb9-f294194bdac9)
+
 
