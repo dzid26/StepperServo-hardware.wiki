@@ -2,5 +2,5 @@
 
 Can be used to offset CANids by 3. 
 
-E.g. if ID1 is jumped, Control Msg id changes 0x22e -> 0x231 amd Status Msg id changes 0x22f -> 0x232.
+E.g. if ID1 is jumped, Control Msg id changes 0x22e -> 0x231 and Status Msg id changes 0x22f -> 0x232.
 Additionally custom msg ids can be saved into the eeprom, see [readme](https://github.com/dzid26/StepperServoCAN/blob/main/README.md#CAN-ids)
